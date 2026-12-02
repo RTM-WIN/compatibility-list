@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "platform": "xbox360-native",
+  "platformName": "360 RC (RTM-Native)",
+  "updated": "2026-12-03",
+  "entries": [
+    {
+      "id": "assassins-creed-iv-black-flag",
+      "title": "Assassin's Creed IV: Black Flag",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "15-21 fps on the ship's deck; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "blue-dragon",
+      "title": "Blue Dragon",
+      "year": 2006,
+      "status": "runnable",
+      "notes": "30 fps in Talta Village; 3 discs: install all three; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "dantes-inferno",
+      "title": "Dante's Inferno",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "34-48 fps in Acre, 60 in menus; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "final-fantasy-xiii",
+      "title": "Final Fantasy XIII",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "30 fps in the first battle area; Japanese disc 1 checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "forza-horizon-2",
+      "title": "Forza Horizon 2",
+      "year": 2014,
+      "status": "in-menu",
+      "notes": "closed by iOS (memory) as the first drive loads",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "gears-of-war-2",
+      "title": "Gears of War 2",
+      "year": 2008,
+      "status": "runnable",
+      "notes": "28-30 fps in its first level; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "rise-of-the-tomb-raider",
+      "title": "Rise of the Tomb Raider",
+      "year": 2015,
+      "status": "runnable",
+      "notes": "13-18 fps with stutter; checked up to the ice cave",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "the-elder-scrolls-v-skyrim",
+      "title": "The Elder Scrolls V: Skyrim",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "13-25 fps in Helgen, 30 in menus; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    }
+  ]
+}
