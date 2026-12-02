@@ -10,6 +10,7 @@ JSON files, one per emulated machine (and one for the 32-bit app), read directly
 | `xbox360-rc.json` | Xbox 360 titles, as RTM EMU's 360 RC runs them (recompiled on the device by the universal recompiler: any disc the player installs) |
 | `xbox360-native.json` | Xbox 360 titles, as the RTM-Native app's 360 RC runs them (the same universal recompiler, in its own app) |
 | `ps4.json` | PS4 titles, as RTM EMU's PS4 SE runs them |
+| `ps4-rtmx4.json` | PS4 titles, as the RTMX4 app runs them (PS4 PG's catalog and PS4 SE); `unchecked` entries are the target list, not yet run |
 | `vita-rc.json` | PS Vita titles, as RTM EMU's VITA RC runs them (recompiled on the device: only games its kit has a pack for) |
 | `vita.json` | PS Vita titles, as RTM EMU's VITA runs them (the Vita3K-based emulator) |
 

@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "platform": "ps4-rtmx4",
+  "platformName": "PS4 (RTMX4)",
+  "updated": "2026-12-03",
+  "entries": [
+    {
+      "id": "dark-souls-remastered",
+      "title": "Dark Souls Remastered",
+      "status": "playable",
+      "notes": "29-30 fps hot, capped at 30",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "status": "runnable",
+      "notes": "18-21 fps; only the opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "god-of-war-iii-remastered",
+      "title": "God of War III Remastered",
+      "status": "playable",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "gravity-rush-remastered",
+      "title": "Gravity Rush Remastered",
+      "status": "playable",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "uncharted-drakes-fortune",
+      "title": "Uncharted: Drake's Fortune (The Nathan Drake Collection)",
+      "status": "runnable",
+      "notes": "720p",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "hollow-knight",
+      "title": "Hollow Knight",
+      "status": "playable",
+      "notes": "33-35 fps",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "13-sentinels-aegis-rim",
+      "title": "13 Sentinels: Aegis Rim",
+      "status": "playable",
+      "notes": "30 fps",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "persona-5-tactica",
+      "title": "Persona 5 Tactica",
+      "status": "runnable",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "celeste",
+      "title": "Celeste",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "dead-cells",
+      "title": "Dead Cells",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "cuphead",
+      "title": "Cuphead",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "hades",
+      "title": "Hades",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "stardew-valley",
+      "title": "Stardew Valley",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "terraria",
+      "title": "Terraria",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "undertale",
+      "title": "Undertale",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "deltarune",
+      "title": "Deltarune",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "shovel-knight-treasure-trove",
+      "title": "Shovel Knight: Treasure Trove",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "hyper-light-drifter",
+      "title": "Hyper Light Drifter",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "blasphemous",
+      "title": "Blasphemous",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "salt-and-sanctuary",
+      "title": "Salt and Sanctuary",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "axiom-verge",
+      "title": "Axiom Verge",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "enter-the-gungeon",
+      "title": "Enter the Gungeon",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "the-binding-of-isaac-rebirth",
+      "title": "The Binding of Isaac: Rebirth",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "spelunky-2",
+      "title": "Spelunky 2",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "rogue-legacy",
+      "title": "Rogue Legacy",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "hotline-miami-1-2",
+      "title": "Hotline Miami 1 & 2",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "super-meat-boy",
+      "title": "Super Meat Boy",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "slay-the-spire",
+      "title": "Slay the Spire",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "darkest-dungeon",
+      "title": "Darkest Dungeon",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "dont-starve",
+      "title": "Don't Starve",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "crypt-of-the-necrodancer",
+      "title": "Crypt of the NecroDancer",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "owlboy",
+      "title": "Owlboy",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "guacamelee-2",
+      "title": "Guacamelee! 2",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "rayman-legends",
+      "title": "Rayman Legends",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "child-of-light",
+      "title": "Child of Light",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "limbo",
+      "title": "Limbo",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "inside",
+      "title": "Inside",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "gris",
+      "title": "Gris",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "night-in-the-woods",
+      "title": "Night in the Woods",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "bastion",
+      "title": "Bastion",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "transistor",
+      "title": "Transistor",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "pyre",
+      "title": "Pyre",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "mark-of-the-ninja-remastered",
+      "title": "Mark of the Ninja: Remastered",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "steamworld-dig-2",
+      "title": "SteamWorld Dig 2",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "sonic-mania",
+      "title": "Sonic Mania",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "fez",
+      "title": "Fez",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "spiritfarer",
+      "title": "Spiritfarer",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "overcooked-2",
+      "title": "Overcooked! 2",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "return-of-the-obra-dinn",
+      "title": "Return of the Obra Dinn",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "sayonara-wild-hearts",
+      "title": "Sayonara Wild Hearts",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "katamari-damacy-reroll",
+      "title": "Katamari Damacy REROLL",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "persona-4-golden",
+      "title": "Persona 4 Golden",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "persona-3-portable",
+      "title": "Persona 3 Portable",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "catherine-full-body",
+      "title": "Catherine: Full Body",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "final-fantasy-vii",
+      "title": "Final Fantasy VII",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "final-fantasy-viii-remastered",
+      "title": "Final Fantasy VIII Remastered",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "final-fantasy-ix",
+      "title": "Final Fantasy IX",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "final-fantasy-x-x-2-hd-remaster",
+      "title": "Final Fantasy X/X-2 HD Remaster",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "final-fantasy-xii-the-zodiac-age",
+      "title": "Final Fantasy XII: The Zodiac Age",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "kingdom-hearts-hd-1-5-2-5-remix",
+      "title": "Kingdom Hearts HD 1.5 + 2.5 ReMIX",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "ni-no-kuni-wrath-of-the-white-witch-remastered",
+      "title": "Ni no Kuni: Wrath of the White Witch Remastered",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "okami-hd",
+      "title": "Okami HD",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "dragons-crown-pro",
+      "title": "Dragon's Crown Pro",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "odin-sphere-leifthrasir",
+      "title": "Odin Sphere Leifthrasir",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "tales-of-vesperia-definitive-edition",
+      "title": "Tales of Vesperia: Definitive Edition",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "tales-of-berseria",
+      "title": "Tales of Berseria",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "the-legend-of-heroes-trails-of-cold-steel-iii",
+      "title": "The Legend of Heroes: Trails of Cold Steel III",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "ys-viii-lacrimosa-of-dana",
+      "title": "Ys VIII: Lacrimosa of Dana",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "valkyria-chronicles-remastered",
+      "title": "Valkyria Chronicles Remastered",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "disgaea-5",
+      "title": "Disgaea 5",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "shin-megami-tensei-iii-nocturne-hd",
+      "title": "Shin Megami Tensei III Nocturne HD",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "danganronpa-trilogy",
+      "title": "Danganronpa Trilogy",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "steins-gate-elite",
+      "title": "Steins;Gate Elite",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "zero-escape-the-nonary-games",
+      "title": "Zero Escape: The Nonary Games",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "phoenix-wright-ace-attorney-trilogy",
+      "title": "Phoenix Wright: Ace Attorney Trilogy",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "octopath-traveler-ii",
+      "title": "Octopath Traveler II",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "shenmue-i-ii",
+      "title": "Shenmue I & II",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "yakuza-0",
+      "title": "Yakuza 0",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "yakuza-kiwami",
+      "title": "Yakuza Kiwami",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "resident-evil-4",
+      "title": "Resident Evil 4",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "resident-evil-hd-remaster",
+      "title": "Resident Evil (HD Remaster)",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "resident-evil-0",
+      "title": "Resident Evil 0",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "resident-evil-revelations",
+      "title": "Resident Evil: Revelations",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "devil-may-cry-hd-collection",
+      "title": "Devil May Cry HD Collection",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "bayonetta-vanquish",
+      "title": "Bayonetta & Vanquish",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "castlevania-requiem",
+      "title": "Castlevania Requiem",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "mega-man-11",
+      "title": "Mega Man 11",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "mega-man-x-legacy-collection",
+      "title": "Mega Man X Legacy Collection",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "uncharted-2-3-the-nathan-drake-collection",
+      "title": "Uncharted 2 & 3 (The Nathan Drake Collection)",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "dark-souls-ii-scholar-of-the-first-sin",
+      "title": "Dark Souls II: Scholar of the First Sin",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "bioshock-the-collection",
+      "title": "BioShock: The Collection",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "doom-64",
+      "title": "DOOM 64",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "quake",
+      "title": "Quake",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "life-is-strange",
+      "title": "Life is Strange",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "the-walking-dead-the-telltale-definitive-series",
+      "title": "The Walking Dead: The Telltale Definitive Series",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "journey",
+      "title": "Journey",
+      "status": "unchecked",
+      "notes": "expected to run well"
+    },
+    {
+      "id": "the-last-of-us-remastered",
+      "title": "The Last of Us Remastered",
+      "status": "unchecked",
+      "notes": "harder: expect 720p, dips"
+    },
+    {
+      "id": "monster-hunter-rise",
+      "title": "Monster Hunter Rise",
+      "status": "unchecked",
+      "notes": "harder: expect 720p, dips"
+    },
+    {
+      "id": "dragons-dogma-dark-arisen",
+      "title": "Dragon's Dogma: Dark Arisen",
+      "status": "unchecked",
+      "notes": "harder: expect 720p, dips"
+    },
+    {
+      "id": "crash-bandicoot-n-sane-trilogy",
+      "title": "Crash Bandicoot N. Sane Trilogy",
+      "status": "unchecked",
+      "notes": "harder: expect 720p, dips"
+    }
+  ]
+}
