@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ps4-rtmx4",
   "platformName": "PS4 (RTMX4)",
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "entries": [
     {
       "id": "dark-souls-remastered",
@@ -55,6 +55,13 @@
       "id": "persona-5-tactica",
       "title": "Persona 5 Tactica",
       "status": "runnable",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "the-last-of-us-remastered",
+      "title": "The Last of Us Remastered",
+      "status": "runnable",
+      "notes": "7-8 fps; only the prologue checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -584,12 +591,6 @@
       "title": "Journey",
       "status": "unchecked",
       "notes": "expected to run well"
-    },
-    {
-      "id": "the-last-of-us-remastered",
-      "title": "The Last of Us Remastered",
-      "status": "unchecked",
-      "notes": "harder: expect 720p, dips"
     },
     {
       "id": "monster-hunter-rise",
