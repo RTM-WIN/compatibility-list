@@ -2478,6 +2478,7 @@
       "isDemo": true,
       "isVN": false,
       "is2D": false,
+      "steamAppID": 3130330,
       "arch": "x64",
       "status": "playable",
       "notes": "Field at 40-52 fps; name entry needs a keyboard",
