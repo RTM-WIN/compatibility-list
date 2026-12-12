@@ -2311,10 +2311,10 @@
       "is2D": true,
       "steamAppID": 4071060,
       "arch": "x64",
-      "status": "in-menu",
-      "notes": "Title screen and demo play at 60 fps; play not checked",
+      "status": "playable",
+      "notes": "60 fps; B confirms, A goes back; pick the pad with LB+RB together",
       "downloadSource": "Steam",
-      "testOnDevice": "Mac (M5 Pro)"
+      "testOnDevice": "iPhone Air"
     },
     {
       "id": "persona-5-royal-2022",
