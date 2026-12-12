@@ -5,6 +5,7 @@ JSON files, one per emulated machine (and one for the 32-bit app), read directly
 | file | machine |
 |---|---|
 | `pc.json` | PC (Windows) titles, 32- and 64-bit |
+| `rtmhub.json` | PC (Windows) titles as the RTMHub app runs them: `pc.json`'s list plus RTMHub3DEngine's results (each with the device it was seen on in `testOnDevice`) |
 | `pc-32bit.json` | PC (Windows) 32-bit titles, as the 32-bit app (RTMHub32) runs them |
 | `xbox360.json` | Xbox 360 titles |
 | `xbox360-rc.json` | Xbox 360 titles, as RTM EMU's 360 RC runs them (recompiled on the device by the universal recompiler: any disc the player installs) |
