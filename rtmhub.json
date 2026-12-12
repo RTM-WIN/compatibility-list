@@ -280,7 +280,7 @@
       "steamAppID": 345350,
       "year": 2015,
       "arch": "x86",
-      "status": "runnable",
+      "status": "playable",
       "notes": "First battle at ~7-8 fps",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
@@ -294,10 +294,22 @@
       "steamAppID": 2161700,
       "year": 2024,
       "arch": "x64",
-      "status": "runnable",
+      "status": "playable",
       "notes": "12-15 fps once the phone warms; Denuvo",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "persona-3-reload-demo",
+      "title": "Persona 3 Reload Demo",
+      "isDemo": true,
+      "isVN": false,
+      "isSimulSub": false,
+      "is2D": false,
+      "steamAppID": 3358440,
+      "arch": "x64",
+      "status": "unchecked",
+      "downloadSource": "Steam"
     },
     {
       "id": "persona-4-golden-2020",
@@ -322,7 +334,7 @@
       "steamAppID": 3259780,
       "year": 2026,
       "arch": "x64",
-      "status": "in-menu",
+      "status": "playable",
       "notes": "Tested with the demo: Menus at 56-60 fps; needs Steam sign-in",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
@@ -336,7 +348,7 @@
       "is2D": false,
       "steamAppID": 4474710,
       "arch": "x64",
-      "status": "in-menu",
+      "status": "playable",
       "notes": "Menus at 56-60 fps; needs Steam sign-in",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
@@ -2403,7 +2415,7 @@
       "steamAppID": 292120,
       "year": 2014,
       "arch": "x86",
-      "status": "runnable",
+      "status": "playable",
       "notes": "Battles at 9-10 fps",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
@@ -2442,7 +2454,7 @@
       "steamAppID": 1687950,
       "year": 2022,
       "arch": "x64",
-      "status": "runnable",
+      "status": "playable",
       "notes": "Opening at 21-25 fps; only the opening checked; Denuvo",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
