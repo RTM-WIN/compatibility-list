@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "pc",
   "platformName": "PC (Windows)",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "entries": [
     {
       "id": "steins-gate-2010",
@@ -111,8 +111,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "b-project-ryusei-fantasia-2024",
+      "title": "B-PROJECT RYUSEI*FANTASIA",
+      "isVN": true,
+      "isSimulSub": false,
+      "is2D": true,
+      "steamAppID": 2349030,
+      "year": 2024,
+      "arch": "x86",
+      "status": "playable",
+      "notes": "Tested with the demo",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "b-project-ryusei-fantasia-demo",
       "title": "B-PROJECT Ryusei*Fantasia (Demo)",
+      "isDemo": true,
       "isVN": true,
       "isSimulSub": false,
       "is2D": true,
@@ -299,8 +314,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "final-fantasy-resonance-2026",
+      "title": "FINAL FANTASY RESONANCE",
+      "isVN": false,
+      "isSimulSub": false,
+      "is2D": false,
+      "steamAppID": 3259780,
+      "year": 2026,
+      "arch": "x64",
+      "status": "in-menu",
+      "notes": "Tested with the demo: Menus at 56-60 fps; needs Steam sign-in",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "final-fantasy-resonance-demo",
       "title": "FINAL FANTASY RESONANCE DEMO",
+      "isDemo": true,
       "isVN": false,
       "isSimulSub": false,
       "is2D": false,
@@ -312,8 +342,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "octopath-traveler-0-2025",
+      "title": "OCTOPATH TRAVELER 0",
+      "isVN": false,
+      "isSimulSub": false,
+      "is2D": false,
+      "steamAppID": 3014320,
+      "year": 2025,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: In-game at 42-59 fps; iPhone not checked",
+      "downloadSource": "Steam",
+      "testOnDevice": "Mac (M5 Pro)"
+    },
+    {
       "id": "octopath-traveler-0-prologue-demo",
       "title": "OCTOPATH TRAVELER 0 Prologue Demo",
+      "isDemo": true,
       "isVN": false,
       "isSimulSub": false,
       "is2D": false,
@@ -338,8 +383,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "iwakura-aria-2025",
+      "title": "Iwakura Aria",
+      "isVN": true,
+      "isSimulSub": false,
+      "is2D": true,
+      "steamAppID": 3197710,
+      "year": 2025,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: Plays on Normal option; Fast option runs out of memory",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "iwakura-aria-trial",
       "title": "Iwakura Aria Trial ver.",
+      "isDemo": true,
       "isVN": true,
       "isSimulSub": false,
       "is2D": true,
@@ -351,8 +411,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "genso-manege-2025",
+      "title": "Genso Manège",
+      "isVN": false,
+      "isSimulSub": false,
+      "is2D": true,
+      "steamAppID": 2497670,
+      "year": 2025,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "genso-manege-demo",
       "title": "Genso Manège Demo",
+      "isDemo": true,
       "isVN": false,
       "isSimulSub": false,
       "is2D": true,
@@ -427,8 +502,23 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "benefitship-2024",
+      "title": "Benefitship",
+      "isVN": false,
+      "isSimulSub": false,
+      "is2D": true,
+      "steamAppID": 2404000,
+      "year": 2024,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "benefitship-demo",
       "title": "Benefitship Demo",
+      "isDemo": true,
       "isVN": false,
       "isSimulSub": false,
       "is2D": true,
@@ -2280,8 +2370,22 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "final-fantasy-xv-windows-edition-2018",
+      "title": "FINAL FANTASY XV WINDOWS EDITION",
+      "isVN": false,
+      "is2D": false,
+      "steamAppID": 637650,
+      "year": 2018,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: ~24 fps; memory near the limit",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "final-fantasy-xv-windows-edition-playable-demo",
       "title": "FINAL FANTASY XV WINDOWS EDITION PLAYABLE DEMO",
+      "isDemo": true,
       "isVN": false,
       "is2D": false,
       "steamAppID": 671210,
@@ -2305,8 +2409,22 @@
       "testOnDevice": "Mac (M5 Pro)"
     },
     {
+      "id": "dokapon-sword-of-fury-2025",
+      "title": "DOKAPON! Sword of Fury",
+      "isVN": false,
+      "is2D": true,
+      "steamAppID": 3077020,
+      "year": 2025,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: 60 fps; B confirms, A goes back; pick the pad with LB+RB together",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "dokapon-sword-of-fury-demo",
       "title": "DOKAPON! Sword of Fury Demo",
+      "isDemo": true,
       "isVN": false,
       "is2D": true,
       "steamAppID": 4071060,
@@ -2330,8 +2448,22 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "metaphor-refantazio-2024",
+      "title": "Metaphor: ReFantazio",
+      "isVN": false,
+      "is2D": false,
+      "steamAppID": 2679460,
+      "year": 2024,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: Field at 40-52 fps; name entry needs a keyboard",
+      "downloadSource": "Steam",
+      "testOnDevice": "Mac (M5 Pro)"
+    },
+    {
       "id": "metaphor-refantazio-prologue-demo",
       "title": "Metaphor: ReFantazio Prologue Demo",
+      "isDemo": true,
       "isVN": false,
       "is2D": false,
       "arch": "x64",
@@ -2341,8 +2473,22 @@
       "testOnDevice": "Mac (M5 Pro)"
     },
     {
+      "id": "fate-samurai-remnant-2023",
+      "title": "Fate/Samurai Remnant",
+      "isVN": false,
+      "is2D": false,
+      "steamAppID": 1902690,
+      "year": 2023,
+      "arch": "x64",
+      "status": "playable",
+      "notes": "Tested with the demo: Set Graphics quality to LOW: 35-40 fps in battle",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "fate-samurai-remnant-demo",
       "title": "Fate/Samurai Remnant DEMO",
+      "isDemo": true,
       "isVN": false,
       "is2D": false,
       "steamAppID": 2659950,
@@ -2353,8 +2499,22 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "monster-hunter-rise-2022",
+      "title": "MONSTER HUNTER RISE",
+      "isVN": false,
+      "is2D": false,
+      "steamAppID": 1446780,
+      "year": 2022,
+      "arch": "x64",
+      "status": "unplayable",
+      "notes": "Tested with the demo: Closes ~35 s in, before drawing anything",
+      "downloadSource": "Steam",
+      "testOnDevice": "Mac (M5 Pro)"
+    },
+    {
       "id": "monster-hunter-rise-sunbreak-demo",
       "title": "Monster Hunter Rise: Sunbreak Demo",
+      "isDemo": true,
       "isVN": false,
       "is2D": false,
       "steamAppID": 1836450,
