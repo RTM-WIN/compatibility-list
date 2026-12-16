@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ps4-rtmx4",
   "platformName": "PS4 (RTMX4)",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "dark-souls-remastered",
@@ -68,7 +68,7 @@
       "id": "bloodborne",
       "title": "Bloodborne",
       "status": "runnable",
-      "notes": "12-15 fps; only the first area checked",
+      "notes": "12-15 fps at 720p, the default; Config > Render resolution offers 540p, 720p, 900p and 1080p (1080p about 10 fps); only the first area checked",
       "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
