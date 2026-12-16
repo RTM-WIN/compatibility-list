@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ps4-rtmx4",
   "platformName": "PS4 (RTMX4)",
-  "updated": "2026-12-06",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "dark-souls-remastered",
@@ -63,6 +63,13 @@
       "status": "runnable",
       "notes": "7-8 fps; only the prologue checked",
       "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "bloodborne",
+      "title": "Bloodborne",
+      "status": "runnable",
+      "notes": "12-15 fps; only the first area checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
       "id": "celeste",
