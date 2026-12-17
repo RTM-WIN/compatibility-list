@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "pc",
   "platformName": "PC (Windows)",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
       "id": "steins-gate-2010",
@@ -41,6 +41,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "playable",
+      "notes": "After the warning page, the screen stays black for up to a minute while it loads",
       "downloadSource": "Steam",
       "testOnDevice": "iPhone Air"
     },
@@ -2962,9 +2963,22 @@
       "year": 2014,
       "arch": "x64",
       "status": "runnable",
-      "notes": "In the opening fish-market chase at a steady 30 fps and the controls work; only the opening was checked",
+      "notes": "Opening at 53-60 fps on RTMHub 2.0.3, 23-30 fps on older versions; only the opening was checked",
       "downloadSource": "Steam",
-      "testOnDevice": "Mac (M5 Pro)"
+      "testOnDevice": "iPad mini (A20 Pro)"
+    },
+    {
+      "id": "path-of-exile-2-2026",
+      "title": "Path of Exile 2",
+      "isVN": false,
+      "is2D": false,
+      "steamAppID": 2694490,
+      "year": 2026,
+      "arch": "x64",
+      "status": "runnable",
+      "notes": "Needs RTMHub 2.0.3. The Riverbank at ~35 fps; a game update can slow it to ~19 fps until RTMHub is updated too; only the opening was checked",
+      "downloadSource": "Steam",
+      "testOnDevice": "iPad mini (A20 Pro)"
     }
   ]
 }
