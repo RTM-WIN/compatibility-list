@@ -61,6 +61,22 @@
       "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
+      "id": "far-cry-3",
+      "title": "Far Cry 3",
+      "year": 2012,
+      "status": "runnable",
+      "notes": "30 fps in menus, 9-15 in its scenes and in play; the world draws nearly black at night but for lights (right by day); full install about 35 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "far-cry-3-blood-dragon",
+      "title": "Far Cry 3: Blood Dragon",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "~6 fps in the opening's helicopter, 25-28 at the title; the world draws nearly black but for lights; the disc's arcade game is what installs; full install about 30 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "far-cry-4",
       "title": "Far Cry 4",
       "year": 2014,
@@ -82,6 +98,22 @@
       "year": 2011,
       "status": "runnable",
       "notes": "18-30 fps through the opening; full install about 5 hr 30 min (98,680 pixel shaders on its disc); only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "gears-of-war-judgment",
+      "title": "Gears of War: Judgment",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "21-23 fps in the first fight, 29-30 in the opening's scenes; full install about 8 hr (125,237 pixel shaders on its disc); only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
+    },
+    {
+      "id": "grand-theft-auto-v",
+      "title": "Grand Theft Auto V",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "~8 fps in the prologue, 30 at the calibration screen; the picture is garbled for the first seconds of play; 2 discs: install both; full install about 10 min (its shaders are in encrypted archives the install can't read); only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -195,6 +227,14 @@
       "status": "intro",
       "notes": "reaches its title screen (30 fps); online-only: Start needs Respawn's servers; full install about 15 min",
       "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "tomb-raider",
+      "title": "Tomb Raider",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "25-30 fps in the opening's cave; full install about 40 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
       "id": "watch-dogs",
