@@ -1,15 +1,31 @@
 {
   "schemaVersion": 1,
   "platform": "xbox360-native",
-  "platformName": "360 RC (RTM-Native)",
-  "updated": "2026-12-15",
+  "platformName": "360 RC (RTM-Native), full install",
+  "updated": "2026-12-18",
   "entries": [
     {
-      "id": "assassins-creed-iv-black-flag",
-      "title": "Assassin's Creed IV: Black Flag",
+      "id": "battlefield-3",
+      "title": "Battlefield 3",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "17-29 fps at the campaign's start (8 launches without a stall); full install about 1 hr 10 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "battlefield-4",
+      "title": "Battlefield 4",
       "year": 2013,
       "status": "runnable",
-      "notes": "15-21 fps on the ship's deck; only its opening checked",
+      "notes": "8-12 fps in the first scene, 30 in menus and videos; dark squares on screen in most launches; full install about 45 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "bioshock-infinite",
+      "title": "BioShock Infinite",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "12-30 fps through the opening; full install about 45 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -17,7 +33,15 @@
       "title": "Blue Dragon",
       "year": 2006,
       "status": "runnable",
-      "notes": "30 fps in Talta Village; 3 discs: install all three; only its opening checked",
+      "notes": "30 fps in Talta Village; 3 discs: install all three; full install about 5 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "crysis-2",
+      "title": "Crysis 2",
+      "year": 2011,
+      "status": "in-menu",
+      "notes": "31 fps in menus, not played past them yet; full install about 1 hr 40 min",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -25,47 +49,39 @@
       "title": "Crysis 3",
       "year": 2013,
       "status": "runnable",
-      "notes": "~7 fps in the first level, 31 in menus; the scene draws almost black; only its opening checked",
-      "testOnDevice": "iPhone Air"
-    },
-    {
-      "id": "dantes-inferno",
-      "title": "Dante's Inferno",
-      "year": 2010,
-      "status": "runnable",
-      "notes": "34-48 fps in Acre, 60 in menus; only its opening checked",
+      "notes": "~7 fps in play, 31 in menus; the scene draws nearly black in play; full install about 1 hr 10 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
       "id": "dragon-age-inquisition",
       "title": "Dragon Age: Inquisition",
       "year": 2014,
-      "status": "intro",
-      "notes": "reaches its title screen (30 fps); after Start it loads the game and hangs on a black screen (the GPU waits on a command buffer the game never fills in); disc 1's content packages copied in by hand (the app does not install them yet), disc 2 installed beside it",
-      "testOnDevice": "iPhone Air"
-    },
-    {
-      "id": "final-fantasy-xiii",
-      "title": "Final Fantasy XIII",
-      "year": 2010,
       "status": "runnable",
-      "notes": "30 fps in the first battle area; Japanese disc 1 checked",
-      "testOnDevice": "iPhone Air"
+      "notes": "17-30 fps through the opening's talks; 2 discs: install both; full install about 35 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
-      "id": "forza-horizon-2",
-      "title": "Forza Horizon 2",
+      "id": "far-cry-4",
+      "title": "Far Cry 4",
       "year": 2014,
-      "status": "in-menu",
-      "notes": "closed by iOS (memory) as the first drive loads",
+      "status": "runnable",
+      "notes": "20-30 fps in the campaign's opening; choose Start (Offline): Online needs Xbox Live; full install about 45 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
+    },
+    {
+      "id": "forza-motorsport-4",
+      "title": "Forza Motorsport 4",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "22-28 fps in a race; the race takes about 4 minutes to load; full install about 15 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
-      "id": "gears-of-war-2",
-      "title": "Gears of War 2",
-      "year": 2008,
+      "id": "gears-of-war-3",
+      "title": "Gears of War 3",
+      "year": 2011,
       "status": "runnable",
-      "notes": "28-30 fps in its first level; only its opening checked",
+      "notes": "18-30 fps through the opening; full install about 5 hr 30 min (98,680 pixel shaders on its disc); only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -73,7 +89,23 @@
       "title": "Halo 4",
       "year": 2012,
       "status": "runnable",
-      "notes": "6-8 fps in the first mission (Dawn), its cinematic ~8 fps; the Prologue movie shows black (audio plays); disc 1 only; only its opening checked",
+      "notes": "10-26 fps in the first mission, 30 in the prologue; disc 1 only; full install about 35 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "halo-reach",
+      "title": "Halo: Reach",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "~10 fps in the first mission, 15 in menus; red specks on screen; full install about 25 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "lost-odyssey",
+      "title": "Lost Odyssey",
+      "year": 2007,
+      "status": "runnable",
+      "notes": "36-55 fps in the first battle; full install about 40 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -81,15 +113,31 @@
       "title": "Metal Gear Solid V: The Phantom Pain",
       "year": 2015,
       "status": "runnable",
-      "notes": "~24 fps in the hospital prologue (the camera moves), 25-36 in menus; plays from disc 2 with disc 1's content packages copied in by hand (the app does not install them yet); Metal Gear Online not built; only its opening checked",
-      "testOnDevice": "iPhone Air"
+      "notes": "17-47 fps through the opening; plays from disc 2: install disc 1, then disc 2; full install about 35 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
       "id": "metro-last-light",
       "title": "Metro: Last Light",
       "year": 2013,
       "status": "runnable",
-      "notes": "13-17 fps in Artyom's room, 10-27 in the intro; image dark, washed out and smeared; only its opening checked",
+      "notes": "16-28 fps in menus, 13-17 in Artyom's room; full install about 10 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "middle-earth-shadow-of-mordor",
+      "title": "Middle-earth: Shadow of Mordor",
+      "year": 2014,
+      "status": "runnable",
+      "notes": "30 fps through the opening; disc 1's installer runs first (about 3 minutes), then install disc 2, which the app puts in the tray and boots; full install about 15 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
+    },
+    {
+      "id": "rage",
+      "title": "Rage",
+      "year": 2011,
+      "status": "boots",
+      "notes": "crashes before it draws anything; full install about 10 min",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -97,23 +145,39 @@
       "title": "Red Dead Redemption",
       "year": 2010,
       "status": "runnable",
-      "notes": "5-6 fps in Armadillo, cutscenes 4-30 fps; striped terrain textures; only its opening checked",
+      "notes": "5-6 fps in play, 13-15 at the title screen; striped ground in play; full install about 15 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
-      "id": "rise-of-the-tomb-raider",
-      "title": "Rise of the Tomb Raider",
-      "year": 2015,
+      "id": "sleeping-dogs",
+      "title": "Sleeping Dogs",
+      "year": 2012,
       "status": "runnable",
-      "notes": "13-18 fps with stutter; checked up to the ice cave",
+      "notes": "8-14 fps in the opening chase, 30 in menus; full install about 10 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
-      "id": "the-elder-scrolls-v-skyrim",
-      "title": "The Elder Scrolls V: Skyrim",
-      "year": 2011,
+      "id": "sonic-unleashed",
+      "title": "Sonic Unleashed",
+      "year": 2008,
+      "status": "in-menu",
+      "notes": "30 fps in menus and the opening video; no stage reached yet; full install about 15 min",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "street-fighter-x-tekken",
+      "title": "Street Fighter X Tekken",
+      "year": 2012,
       "status": "runnable",
-      "notes": "13-25 fps in Helgen, 30 in menus; only its opening checked",
+      "notes": "16-20 fps in a match on the iPhone Air, 38-40 on the iPad mini (A20 Pro), 55-60 in menus; full install about 8 min; only its first matches checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "tekken-6",
+      "title": "Tekken 6",
+      "year": 2009,
+      "status": "runnable",
+      "notes": "60 fps in a fight; full install about 25 min; only its first fights checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -121,7 +185,7 @@
       "title": "The Witcher 2: Assassins of Kings",
       "year": 2012,
       "status": "runnable",
-      "notes": "21-25 fps walking in the prologue camp, 30 in menus; one dialogue line stopped advancing once (the pause menu got it going); disc 1 only; only its opening checked",
+      "notes": "17-21 fps in the prologue, 30 in menus and videos; disc 1 only; full install about 20 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
@@ -129,8 +193,16 @@
       "title": "Titanfall",
       "year": 2014,
       "status": "intro",
-      "notes": "reaches its title screen; online-only: Start needs Respawn's servers",
+      "notes": "reaches its title screen (30 fps); online-only: Start needs Respawn's servers; full install about 15 min",
       "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "watch-dogs",
+      "title": "Watch Dogs",
+      "year": 2014,
+      "status": "runnable",
+      "notes": "12-30 fps through the opening; 2 discs: install both; full install about 55 min; only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     }
   ]
 }

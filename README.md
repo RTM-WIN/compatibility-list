@@ -9,7 +9,8 @@ JSON files, one per emulated machine (and one for the 32-bit app), read directly
 | `pc-32bit.json` | PC (Windows) 32-bit titles, as the 32-bit app (RTMHub32) runs them |
 | `xbox360.json` | Xbox 360 titles |
 | `xbox360-rc.json` | Xbox 360 titles, as RTM EMU's 360 RC runs them (recompiled on the device by the universal recompiler: any disc the player installs) |
-| `xbox360-native.json` | Xbox 360 titles, as the RTM-Native app's 360 RC runs them (the same universal recompiler, in its own app) |
+| `xbox360-native.json` | Xbox 360 titles, as the RTM-Native app's 360 RC runs them (the same universal recompiler, in its own app) after a full install: the game's pixel and vertex shaders built at install. Each note gives the full install's time as the app estimates it for an iPhone Air. The app's "Full Install" tab |
+| `xbox360-native-no-shader.json` | the same, installed without shaders (as tested up to 2026-12-16): the list `xbox360-native.json` was until 2026-12-18. The app's "Quick Install" tab |
 | `ps4.json` | PS4 titles, as RTM EMU's PS4 SE runs them |
 | `ps4-rtmx4.json` | PS4 titles, as the RTMX4 app runs them (PS4 PG's catalog and PS4 SE); `unchecked` entries are the target list, not yet run |
 | `vita-rc.json` | PS Vita titles, as RTM EMU's VITA RC runs them (recompiled on the device: only games its kit has a pack for) |

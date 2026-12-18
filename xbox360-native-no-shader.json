@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "platform": "xbox360-native-no-shader",
+  "platformName": "360 RC (RTM-Native), installed without shaders",
+  "updated": "2026-12-16",
+  "entries": [
+    {
+      "id": "assassins-creed-iv-black-flag",
+      "title": "Assassin's Creed IV: Black Flag",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "15-21 fps on the ship's deck; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "blue-dragon",
+      "title": "Blue Dragon",
+      "year": 2006,
+      "status": "runnable",
+      "notes": "30 fps in Talta Village; 3 discs: install all three; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "crysis-3",
+      "title": "Crysis 3",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "~7 fps in the first level, 31 in menus; the scene draws almost black; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "dantes-inferno",
+      "title": "Dante's Inferno",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "34-48 fps in Acre, 60 in menus; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "dragon-age-inquisition",
+      "title": "Dragon Age: Inquisition",
+      "year": 2014,
+      "status": "intro",
+      "notes": "reaches its title screen (30 fps); after Start it loads the game and hangs on a black screen (the GPU waits on a command buffer the game never fills in); disc 1's content packages copied in by hand (the app does not install them yet), disc 2 installed beside it",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "far-cry-4",
+      "title": "Far Cry 4",
+      "year": 2014,
+      "status": "runnable",
+      "notes": "9-10 fps through its opening (the bus, the checkpoint, Pagan Min's dinner), 30 in menus; choose Start (Offline): Online needs Xbox Live; installs its game data from the launcher; only its opening cutscenes checked, not yet in control",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "final-fantasy-xiii",
+      "title": "Final Fantasy XIII",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "30 fps in the first battle area; Japanese disc 1 checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "forza-horizon-2",
+      "title": "Forza Horizon 2",
+      "year": 2014,
+      "status": "in-menu",
+      "notes": "closed by iOS (memory) as the first drive loads",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "forza-motorsport-4",
+      "title": "Forza Motorsport 4",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "23-26 fps driving its first race (Bernese Alps), 30 in menus; the race takes about 4 minutes to load; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "gears-of-war-2",
+      "title": "Gears of War 2",
+      "year": 2008,
+      "status": "runnable",
+      "notes": "28-30 fps in its first level; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "gears-of-war-3",
+      "title": "Gears of War 3",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "14-20 fps walking in Act I, 30 in menus; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "halo-4",
+      "title": "Halo 4",
+      "year": 2012,
+      "status": "runnable",
+      "notes": "6-8 fps in the first mission (Dawn), its cinematic ~8 fps; the Prologue movie shows black (audio plays); disc 1 only; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "metal-gear-solid-v-the-phantom-pain",
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "year": 2015,
+      "status": "runnable",
+      "notes": "~24 fps in the hospital prologue (the camera moves), 25-36 in menus; plays from disc 2 with disc 1's content packages copied in by hand (the app does not install them yet); Metal Gear Online not built; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "metro-last-light",
+      "title": "Metro: Last Light",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "13-17 fps in Artyom's room, 10-27 in the intro; image dark, washed out and smeared; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "middle-earth-shadow-of-mordor",
+      "title": "Middle-earth: Shadow of Mordor",
+      "year": 2014,
+      "status": "runnable",
+      "notes": "18-22 fps sparring in the prologue (counter and camera work); disc 1's installer runs first (about 3 minutes), then install disc 2, which the app puts in the tray and boots; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "red-dead-redemption",
+      "title": "Red Dead Redemption",
+      "year": 2010,
+      "status": "runnable",
+      "notes": "5-6 fps in Armadillo, cutscenes 4-30 fps; striped terrain textures; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "rise-of-the-tomb-raider",
+      "title": "Rise of the Tomb Raider",
+      "year": 2015,
+      "status": "runnable",
+      "notes": "13-18 fps with stutter; checked up to the ice cave",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "the-elder-scrolls-v-skyrim",
+      "title": "The Elder Scrolls V: Skyrim",
+      "year": 2011,
+      "status": "runnable",
+      "notes": "13-25 fps in Helgen, 30 in menus; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "the-witcher-2-assassins-of-kings",
+      "title": "The Witcher 2: Assassins of Kings",
+      "year": 2012,
+      "status": "runnable",
+      "notes": "21-25 fps walking in the prologue camp, 30 in menus; one dialogue line stopped advancing once (the pause menu got it going); disc 1 only; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "titanfall",
+      "title": "Titanfall",
+      "year": 2014,
+      "status": "intro",
+      "notes": "reaches its title screen; online-only: Start needs Respawn's servers",
+      "testOnDevice": "iPhone Air"
+    }
+  ]
+}
