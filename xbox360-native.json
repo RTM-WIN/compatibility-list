@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "xbox360-native",
   "platformName": "360 RC (RTM-Native), full install",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "battlefield-3",
@@ -138,6 +138,14 @@
       "year": 2007,
       "status": "runnable",
       "notes": "36-55 fps in the first battle; full install about 40 min; only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "max-payne-3",
+      "title": "Max Payne 3",
+      "year": 2012,
+      "status": "runnable",
+      "notes": "25-29 fps in its opening scenes; in the first fight ~10 fps after a quick install, 14-15 after a full install; 2 discs: install both; full install about 11 min (measured); only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
