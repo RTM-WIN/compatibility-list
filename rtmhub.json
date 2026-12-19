@@ -3186,7 +3186,7 @@
       "steamAppID": 307690,
       "year": 2014,
       "arch": "x64",
-      "status": "runnable",
+      "status": "playable",
       "notes": "Opening at 53-60 fps on RTMHub 2.0.3, 23-30 fps on older versions; only the opening was checked",
       "downloadSource": "Steam",
       "testOnDevice": "iPad mini (A20 Pro)"
