@@ -53,6 +53,14 @@
       "testOnDevice": "iPhone Air"
     },
     {
+      "id": "dead-space-3",
+      "title": "Dead Space 3",
+      "year": 2013,
+      "status": "runnable",
+      "notes": "19-22 fps in the prologue's snow; its first play after a full install drew the title and menus cyan, right from the next play on; one first launch stopped at the title, the next went on; 2 discs: install both; full install about 12 min (measured); only its opening checked",
+      "testOnDevice": "iPhone Air"
+    },
+    {
       "id": "dragon-age-inquisition",
       "title": "Dragon Age: Inquisition",
       "year": 2014,
@@ -139,6 +147,14 @@
       "status": "runnable",
       "notes": "36-55 fps in the first battle; full install about 40 min; only its opening checked",
       "testOnDevice": "iPhone Air"
+    },
+    {
+      "id": "mass-effect-3",
+      "title": "Mass Effect 3",
+      "year": 2012,
+      "status": "runnable",
+      "notes": "30 fps in the first fight in Vancouver; its loading screens' video shows green; 2 discs: install both; full install about 3 hr 45 min (3 hr on the iPad, measured: disc 2 builds disc 1's shaders again); only its opening checked",
+      "testOnDevice": "iPad mini (A20 Pro)"
     },
     {
       "id": "max-payne-3",
