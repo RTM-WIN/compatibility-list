@@ -50,7 +50,8 @@ release. That is the point of keeping them in their own repository.
 | `title` | yes | the title as a player would recognise it |
 | `isDemo` | no | `true` for a demo or trial. The app's Compatibility page leaves demos out and shows the full game instead, so every demo needs its full game as an entry of its own (its own `id` and `steamAppID`, the demo's `status`, notes starting `Tested with the demo`) until the full game is tested itself. The Library still matches a demo the player has added to its demo entry. Left out, a title counts as not a demo |
 | `isVN` | no | `true` for a visual novel. Left out, a title counts as not one |
-| `is2D` | no | `true` when the game is drawn from 2D art (illustrations, sprites, pixel art), even if its engine places that art in 3D; `false` for a 3D world. The app's Compatibility page has one filter besides All, Dual-Sub Visual Novels: `isVN`, `is2D` and `isSimulSub` all `true`. Left out, a title counts as not 2D |
+| `isJRPG` | no | `true` for a JRPG: a story-driven role-playing game in the Japanese console style, with turn-based, tactical or action-RPG battles (Final Fantasy, Dragon Quest, Persona, Trails, Ys, Disgaea, FRONT MISSION). Games made outside Japan count when Steam players tag them JRPG and they play that way (Epic Battle Fantasy 4, Banner of the Maid). Not for action games, soulslikes, card or board games, metroidvanias, or visual novels with light RPG parts. A demo takes its full game's value. Left out, a title counts as not one |
+| `is2D` | no | `true` when the game is drawn from 2D art (illustrations, sprites, pixel art), even if its engine places that art in 3D; `false` for a 3D world. The app's Compatibility page filters on these flags: JRPGs (`isJRPG`), Visual Novels (`isVN`) and Dual-Sub Visual Novels (`isVN`, `is2D` and `isSimulSub` all `true`). Left out, a title counts as not 2D |
 | `isSimulSub` | no | `true` when the game can show text in two languages on screen at the same time (e.g. Japanese and English together), not just switch between them. Left out, a title counts as not having it |
 | `steamAppID` | no | the game's Steam app id (the number in its store URL). The app's Steam tab uses it for the "Verified games" filter, so a demo gets the **demo's** id, not the full game's. Leave it out for titles that are not on Steam |
 | `year` | no | release year, shown beside the title |
@@ -86,3 +87,10 @@ rather than misread it.
 
 Keep `updated` current; the app shows it, and a stale date is how a reader tells
 a quiet list from an abandoned one.
+
+`appVersion` (optional, `rtmhub.json`) is the RTMHub version the list's results
+were tested with, e.g. `"2.0.4"`. An app older than it shows a note on its
+Compatibility page asking the player to update, because some results need fixes
+that older apps do not have. Raise it when a result depends on a new release,
+and push that change only once the release is in players' hands: an app told to
+update to a version that is not out yet has nothing to update to.
