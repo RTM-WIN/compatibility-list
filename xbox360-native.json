@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "xbox360-native",
   "platformName": "360 RC (RTM-Native), full install",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
     {
       "id": "battlefield-3",
@@ -192,8 +192,8 @@
       "id": "rage",
       "title": "Rage",
       "year": 2011,
-      "status": "boots",
-      "notes": "crashes before it draws anything; full install about 10 min",
+      "status": "runnable",
+      "notes": "48-57 fps in the opening, in the Ark, 60 at the title; the Ark's walls draw flat and dark, without their texture detail; full install about 10 min; only its opening checked",
       "testOnDevice": "iPhone Air"
     },
     {
