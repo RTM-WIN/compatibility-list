@@ -2,8 +2,16 @@
   "schemaVersion": 1,
   "platform": "xbox360-native",
   "platformName": "360 RC (RTM-Native), full install",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "entries": [
+    {
+      "id": "batman-arkham-city",
+      "title": "Batman: Arkham City",
+      "year": 2011,
+      "status": "intro",
+      "notes": "30 fps in menus, 22-26 in the story's opening; stops at its first Escape prompt (the left stick turns the view but doesn't free Bruce), so not played past it; choose Continue without Catwoman (her code needs Xbox Live); full install about 38 min",
+      "testOnDevice": "iPhone Air"
+    },
     {
       "id": "battlefield-3",
       "title": "Battlefield 3",
