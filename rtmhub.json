@@ -4811,7 +4811,7 @@
       "year": 2020,
       "arch": "x86",
       "status": "playable",
-      "notes": "Tested with the demo: its title film (Windows Media Video with WMA Pro sound) now plays, about 12 fps at the title and about 1 GB of memory; the title menu and the story take mouse clicks and taps with a per-game setting added after 2.1 (13) (before it, the title menu ignored clicks and needed Tab and Enter); the story plays at 30 fps; about one launch in six crashed before the title (illegal instruction); iPhone not checked",
+      "notes": "Tested with the demo: its title film (Windows Media Video with WMA Pro sound) now plays, about 12 fps at the title and about 1 GB of memory; the title menu and the story take mouse clicks and taps with a per-game setting added in 2.1.1 (before it, the title menu ignored clicks and needed Tab and Enter); the story plays at 30 fps; about one launch in six crashed before the title (illegal instruction); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -4825,7 +4825,7 @@
       "steamAppID": 1204340,
       "arch": "x86",
       "status": "playable",
-      "notes": "Its title film (Windows Media Video with WMA Pro sound) now plays, about 12 fps at the title and about 1 GB of memory; the title menu and the story take mouse clicks and taps with a per-game setting added after 2.1 (13) (before it, the title menu ignored clicks and needed Tab and Enter); the story plays at 30 fps; about one launch in six crashed before the title (illegal instruction); iPhone not checked",
+      "notes": "Its title film (Windows Media Video with WMA Pro sound) now plays, about 12 fps at the title and about 1 GB of memory; the title menu and the story take mouse clicks and taps with a per-game setting added in 2.1.1 (before it, the title menu ignored clicks and needed Tab and Enter); the story plays at 30 fps; about one launch in six crashed before the title (illegal instruction); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -5791,7 +5791,7 @@
       "year": 2023,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Tested with the demo: Unreal Engine; needs AVX, which RTMHub turns on for it after 2.1 (13) (without it the screen stays black); 60 fps; uses about 2.3 GB of memory; the controller works on the opening screens, but the title menu then ignores the controller, keyboard and mouse while every game thread waits; the cause isn't known; iPhone not checked",
+      "notes": "Tested with the demo: Unreal Engine; needs AVX, which RTMHub turns on for it since 2.1.1 (without it the screen stays black); 60 fps; uses about 2.3 GB of memory; the controller works on the opening screens, but the title menu then ignores the controller, keyboard and mouse while every game thread waits; the cause isn't known; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -5805,7 +5805,7 @@
       "steamAppID": 2512710,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Unreal Engine; needs AVX, which RTMHub turns on for it after 2.1 (13) (without it the screen stays black); 60 fps; uses about 2.3 GB of memory; the controller works on the opening screens, but the title menu then ignores the controller, keyboard and mouse while every game thread waits; the cause isn't known; iPhone not checked",
+      "notes": "Unreal Engine; needs AVX, which RTMHub turns on for it since 2.1.1 (without it the screen stays black); 60 fps; uses about 2.3 GB of memory; the controller works on the opening screens, but the title menu then ignores the controller, keyboard and mouse while every game thread waits; the cause isn't known; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -5987,7 +5987,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; crashed at launch until a Windows text-scale setting it asks for was answered (fixed after 2.1 (13)); now 30 fps in its 3D scenes; uses about 2.6 GB of memory; mouse clicks and touch advance the story and pick choices; Steam lists no controller support; iPhone not checked",
+      "notes": "Tested with the demo: Unity; crashed at launch until a Windows text-scale setting it asks for was answered (fixed in 2.1.1); now 30 fps in its 3D scenes; uses about 2.6 GB of memory; mouse clicks and touch advance the story and pick choices; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6001,7 +6001,7 @@
       "steamAppID": 5143280,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; crashed at launch until a Windows text-scale setting it asks for was answered (fixed after 2.1 (13)); now 30 fps in its 3D scenes; uses about 2.6 GB of memory; mouse clicks and touch advance the story and pick choices; Steam lists no controller support; iPhone not checked",
+      "notes": "Unity; crashed at launch until a Windows text-scale setting it asks for was answered (fixed in 2.1.1); now 30 fps in its 3D scenes; uses about 2.6 GB of memory; mouse clicks and touch advance the story and pick choices; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6183,7 +6183,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: opening film, title, difficulty select and the first story scenes up to the name entry at 60 fps (about 30 in one heavy scene); uses about 3.5 GB of memory; needs RTMHub after 2.1 (13): its Steam add-on check stopped it on the loading screen until RTMHub's Steam layer reported the game's folder, and the controller needs the Windows.Gaming.Input pad setting it now gets by default (keyboard works without it); battles not reached; iPhone not checked",
+      "notes": "Tested with the demo: opening film, title, difficulty select and the first story scenes up to the name entry at 60 fps (about 30 in one heavy scene); uses about 3.5 GB of memory; needs RTMHub 2.1.1 or newer: its Steam add-on check stopped it on the loading screen until RTMHub's Steam layer reported the game's folder, and the controller needs the Windows.Gaming.Input pad setting it now gets by default (keyboard works without it); battles not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6197,7 +6197,7 @@
       "steamAppID": 3907460,
       "arch": "x64",
       "status": "playable",
-      "notes": "Opening film, title, difficulty select and the first story scenes up to the name entry at 60 fps (about 30 in one heavy scene); uses about 3.5 GB of memory; needs RTMHub after 2.1 (13): its Steam add-on check stopped it on the loading screen until RTMHub's Steam layer reported the game's folder, and the controller needs the Windows.Gaming.Input pad setting it now gets by default (keyboard works without it); battles not reached; iPhone not checked",
+      "notes": "Opening film, title, difficulty select and the first story scenes up to the name entry at 60 fps (about 30 in one heavy scene); uses about 3.5 GB of memory; needs RTMHub 2.1.1 or newer: its Steam add-on check stopped it on the loading screen until RTMHub's Steam layer reported the game's folder, and the controller needs the Windows.Gaming.Input pad setting it now gets by default (keyboard works without it); battles not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6295,7 +6295,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: title, new game and about 25 minutes of the story at 60 fps; memory grew from about 1.3 to 3.5 GB over that time; mouse and touch work; the controller needs RTMHub after 2.1 (13), which turns on the Windows.Gaming.Input pad setting for it (A then picks menu entries and advances the text); iPhone not checked",
+      "notes": "Tested with the demo: title, new game and about 25 minutes of the story at 60 fps; memory grew from about 1.3 to 3.5 GB over that time; mouse and touch work; the controller needs RTMHub 2.1.1 or newer, which turns on the Windows.Gaming.Input pad setting for it (A then picks menu entries and advances the text); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6309,7 +6309,7 @@
       "steamAppID": 4976840,
       "arch": "x64",
       "status": "playable",
-      "notes": "Title, new game and about 25 minutes of the story at 60 fps; memory grew from about 1.3 to 3.5 GB over that time; mouse and touch work; the controller needs RTMHub after 2.1 (13), which turns on the Windows.Gaming.Input pad setting for it (A then picks menu entries and advances the text); iPhone not checked",
+      "notes": "Title, new game and about 25 minutes of the story at 60 fps; memory grew from about 1.3 to 3.5 GB over that time; mouse and touch work; the controller needs RTMHub 2.1.1 or newer, which turns on the Windows.Gaming.Input pad setting for it (A then picks menu entries and advances the text); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6407,7 +6407,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: needs RTMHub after 2.1 (13), which turns on AVX for it (without it the game crashes after its logo); first-run graphics settings, Bandai Namco's privacy policy accepted (the optional data-analysis consent declined), character creation, the story and the first mission at 60 fps; the opening film plays at only about 14 fps; uses about 2.4 GB of memory; the controller walks, aims and switches weapons; fighting enemies not reached; iPhone not checked",
+      "notes": "Tested with the demo: needs RTMHub 2.1.1 or newer, which turns on AVX for it (without it the game crashes after its logo); first-run graphics settings, Bandai Namco's privacy policy accepted (the optional data-analysis consent declined), character creation, the story and the first mission at 60 fps; the opening film plays at only about 14 fps; uses about 2.4 GB of memory; the controller walks, aims and switches weapons; fighting enemies not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6421,7 +6421,7 @@
       "steamAppID": 3635900,
       "arch": "x64",
       "status": "playable",
-      "notes": "Needs RTMHub after 2.1 (13), which turns on AVX for it (without it the game crashes after its logo); first-run graphics settings, Bandai Namco's privacy policy accepted (the optional data-analysis consent declined), character creation, the story and the first mission at 60 fps; the opening film plays at only about 14 fps; uses about 2.4 GB of memory; the controller walks, aims and switches weapons; fighting enemies not reached; iPhone not checked",
+      "notes": "Needs RTMHub 2.1.1 or newer, which turns on AVX for it (without it the game crashes after its logo); first-run graphics settings, Bandai Namco's privacy policy accepted (the optional data-analysis consent declined), character creation, the story and the first mission at 60 fps; the opening film plays at only about 14 fps; uses about 2.4 GB of memory; the controller walks, aims and switches weapons; fighting enemies not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6659,7 +6659,7 @@
       "year": 2018,
       "arch": "x86",
       "status": "playable",
-      "notes": "Tested with the demo: opens in a window and goes straight into the story; the demo's text is Simplified Chinese (Steam also lists Japanese with voices); Enter advances the text; clicks need RTMHub after 2.1 (13), which turns on the desktop-window setting for it; the menu bar's labels show as question marks; the controller does nothing (Steam lists no controller support); iPhone not checked",
+      "notes": "Tested with the demo: opens in a window and goes straight into the story; the demo's text is Simplified Chinese (Steam also lists Japanese with voices); Enter advances the text; clicks need RTMHub 2.1.1 or newer, which turns on the desktop-window setting for it; the menu bar's labels show as question marks; the controller does nothing (Steam lists no controller support); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6673,7 +6673,7 @@
       "steamAppID": 783130,
       "arch": "x86",
       "status": "playable",
-      "notes": "Opens in a window and goes straight into the story; the demo's text is Simplified Chinese (Steam also lists Japanese with voices); Enter advances the text; clicks need RTMHub after 2.1 (13), which turns on the desktop-window setting for it; the menu bar's labels show as question marks; the controller does nothing (Steam lists no controller support); iPhone not checked",
+      "notes": "Opens in a window and goes straight into the story; the demo's text is Simplified Chinese (Steam also lists Japanese with voices); Enter advances the text; clicks need RTMHub 2.1.1 or newer, which turns on the desktop-window setting for it; the menu bar's labels show as question marks; the controller does nothing (Steam lists no controller support); iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6743,7 +6743,7 @@
       "year": 2019,
       "arch": "x86",
       "status": "in-menu",
-      "notes": "Tested with the demo: opens in a window; title and its save, load and chapter panels at 60 fps, with labels in Simplified Chinese; Tab and Enter work, and with RTMHub after 2.1 (13) clicks reach the game (the same desktop-window setting as Monobeno); the story wasn't reached in my test: the chapter list is empty on a fresh save and my test pointer couldn't hit the after-story list; iPhone not checked",
+      "notes": "Tested with the demo: opens in a window; title and its save, load and chapter panels at 60 fps, with labels in Simplified Chinese; Tab and Enter work, and with RTMHub 2.1.1 or newer clicks reach the game (the same desktop-window setting as Monobeno); the story wasn't reached in my test: the chapter list is empty on a fresh save and my test pointer couldn't hit the after-story list; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -6757,7 +6757,7 @@
       "steamAppID": 832400,
       "arch": "x86",
       "status": "in-menu",
-      "notes": "Opens in a window; title and its save, load and chapter panels at 60 fps, with labels in Simplified Chinese; Tab and Enter work, and with RTMHub after 2.1 (13) clicks reach the game (the same desktop-window setting as Monobeno); the story wasn't reached in my test: the chapter list is empty on a fresh save and my test pointer couldn't hit the after-story list; iPhone not checked",
+      "notes": "Opens in a window; title and its save, load and chapter panels at 60 fps, with labels in Simplified Chinese; Tab and Enter work, and with RTMHub 2.1.1 or newer clicks reach the game (the same desktop-window setting as Monobeno); the story wasn't reached in my test: the chapter list is empty on a fresh save and my test pointer couldn't hit the after-story list; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -8955,7 +8955,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Tested with the Endless Ragnarok Demo: it starts only with AVX turned on, now a default for the game (it runs AVX code at start-up; on RTMHub 2.1.1 (14) and older it ends 2.5 s after start); then the language, brightness and audiovisual setup, the demo notice and the title at 56-59 fps, about 5.2-5.8 GB of memory; the controller works; the game then asks to accept Cygames' Terms of Service, which was not accepted in this test, so play was not reached; iPhone not checked",
+      "notes": "Tested with the Endless Ragnarok Demo: it starts only with AVX turned on, now a default for the game (it runs AVX code at start-up; on RTMHub 2.1 and older it ends 2.5 s after start); then the language, brightness and audiovisual setup, the demo notice and the title at 56-59 fps, about 5.2-5.8 GB of memory; the controller works; the game then asks to accept Cygames' Terms of Service, which was not accepted in this test, so play was not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -8969,7 +8969,7 @@
       "steamAppID": 4196050,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "It starts only with AVX turned on, now a default for the game (it runs AVX code at start-up; on RTMHub 2.1.1 (14) and older it ends 2.5 s after start); then the language, brightness and audiovisual setup, the demo notice and the title at 56-59 fps, about 5.2-5.8 GB of memory; the controller works; the game then asks to accept Cygames' Terms of Service, which was not accepted in this test, so play was not reached; iPhone not checked",
+      "notes": "It starts only with AVX turned on, now a default for the game (it runs AVX code at start-up; on RTMHub 2.1 and older it ends 2.5 s after start); then the language, brightness and audiovisual setup, the demo notice and the title at 56-59 fps, about 5.2-5.8 GB of memory; the controller works; the game then asks to accept Cygames' Terms of Service, which was not accepted in this test, so play was not reached; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M5 Pro)"
     },
@@ -8983,7 +8983,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; title, New Game, the opening film and the first rooms at 60 fps, 2.5-3 GB of memory; on RTMHub 2.1.1 (14) and older the controller is not read (keyboard works); fixed: menus and walking with the controller; iPhone not checked",
+      "notes": "Tested with the demo: Unity; title, New Game, the opening film and the first rooms at 60 fps, 2.5-3 GB of memory; on RTMHub 2.1 and older the controller is not read (keyboard works); fixed: menus and walking with the controller; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -8997,7 +8997,7 @@
       "steamAppID": 3381200,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; title, New Game, the opening film and the first rooms at 60 fps, 2.5-3 GB of memory; on RTMHub 2.1.1 (14) and older the controller is not read (keyboard works); fixed: menus and walking with the controller; iPhone not checked",
+      "notes": "Unity; title, New Game, the opening film and the first rooms at 60 fps, 2.5-3 GB of memory; on RTMHub 2.1 and older the controller is not read (keyboard works); fixed: menus and walking with the controller; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9039,7 +9039,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity IL2CPP; on RTMHub 2.1.1 (14) and older it closes 7 s after every launch (c0000005); fixed: RTMHub now really stops a game's threads when the game asks, which Unity's memory collector needs; title at 60 fps, the storybook opening at 54-56 fps and the first outdoor path at about 49 fps; 8.5 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
+      "notes": "Tested with the demo: Unity IL2CPP; on RTMHub 2.1 and older it closes 7 s after every launch (c0000005); fixed: RTMHub now really stops a game's threads when the game asks, which Unity's memory collector needs; title at 60 fps, the storybook opening at 54-56 fps and the first outdoor path at about 49 fps; 8.5 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9053,7 +9053,7 @@
       "steamAppID": 3730150,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity IL2CPP; on RTMHub 2.1.1 (14) and older it closes 7 s after every launch (c0000005); fixed: RTMHub now really stops a game's threads when the game asks, which Unity's memory collector needs; title at 60 fps, the storybook opening at 54-56 fps and the first outdoor path at about 49 fps; 8.5 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
+      "notes": "Unity IL2CPP; on RTMHub 2.1 and older it closes 7 s after every launch (c0000005); fixed: RTMHub now really stops a game's threads when the game asks, which Unity's memory collector needs; title at 60 fps, the storybook opening at 54-56 fps and the first outdoor path at about 49 fps; 8.5 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9151,7 +9151,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; title at 57 fps, then the stronghold with the first hero at 42-58 fps, 2.7-3.7 GB of memory; on RTMHub 2.1.1 (14) and older the controller does nothing; fixed: the stick walks the hero; the title menu still needs a click or a tap; iPhone not checked",
+      "notes": "Tested with the demo: Unity; title at 57 fps, then the stronghold with the first hero at 42-58 fps, 2.7-3.7 GB of memory; on RTMHub 2.1 and older the controller does nothing; fixed: the stick walks the hero; the title menu still needs a click or a tap; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9165,7 +9165,7 @@
       "steamAppID": 2083070,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; title at 57 fps, then the stronghold with the first hero at 42-58 fps, 2.7-3.7 GB of memory; on RTMHub 2.1.1 (14) and older the controller does nothing; fixed: the stick walks the hero; the title menu still needs a click or a tap; iPhone not checked",
+      "notes": "Unity; title at 57 fps, then the stronghold with the first hero at 42-58 fps, 2.7-3.7 GB of memory; on RTMHub 2.1 and older the controller does nothing; fixed: the stick walks the hero; the title menu still needs a click or a tap; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9179,7 +9179,7 @@
       "steamAppID": 219030,
       "arch": "x86",
       "status": "playable",
-      "notes": "32-bit Direct3D 9; on RTMHub 2.1.1 (14) and older the title menu takes neither controller nor keyboard; fixed: RTMHub now lists the controller in DirectInput for it; New Game, Yunica, then the first floor of the tower, walking and fighting at 60 fps, 0.7 GB of memory; iPhone not checked",
+      "notes": "32-bit Direct3D 9; on RTMHub 2.1 and older the title menu takes neither controller nor keyboard; fixed: RTMHub now lists the controller in DirectInput for it; New Game, Yunica, then the first floor of the tower, walking and fighting at 60 fps, 0.7 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9249,7 +9249,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it closes 2 s after start (it needs AVX) and would show a square picture; fixed: both are now set for it; title at 60 fps, about 1.5 min of loading, then the first area at about 46 fps, 7 GB of memory; the controller works; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it closes 2 s after start (it needs AVX) and would show a square picture; fixed: both are now set for it; title at 60 fps, about 1.5 min of loading, then the first area at about 46 fps, 7 GB of memory; the controller works; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9263,7 +9263,7 @@
       "steamAppID": 3563400,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it closes 2 s after start (it needs AVX) and would show a square picture; fixed: both are now set for it; title at 60 fps, about 1.5 min of loading, then the first area at about 46 fps, 7 GB of memory; the controller works; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it closes 2 s after start (it needs AVX) and would show a square picture; fixed: both are now set for it; title at 60 fps, about 1.5 min of loading, then the first area at about 46 fps, 7 GB of memory; the controller works; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9305,7 +9305,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it reads no controller; fixed; on the language page Continue wants A held for about 2 s; title and menu at 60 fps, the 4-minute opening film at 26-31 fps, then the docks and the city at 19-24 fps, 3.4 GB of memory; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it reads no controller; fixed; on the language page Continue wants A held for about 2 s; title and menu at 60 fps, the 4-minute opening film at 26-31 fps, then the docks and the city at 19-24 fps, 3.4 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9319,7 +9319,7 @@
       "steamAppID": 5000760,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it reads no controller; fixed; on the language page Continue wants A held for about 2 s; title and menu at 60 fps, the 4-minute opening film at 26-31 fps, then the docks and the city at 19-24 fps, 3.4 GB of memory; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it reads no controller; fixed; on the language page Continue wants A held for about 2 s; title and menu at 60 fps, the 4-minute opening film at 26-31 fps, then the docks and the city at 19-24 fps, 3.4 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9333,7 +9333,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it reads no controller (keyboard and mouse work); fixed; title at 60 fps, a new save on Hard, then the first cave, walking and turning at 54-60 fps, 3.8 GB of memory; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it reads no controller (keyboard and mouse work); fixed; title at 60 fps, a new save on Hard, then the first cave, walking and turning at 54-60 fps, 3.8 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9347,7 +9347,7 @@
       "steamAppID": 2845200,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it reads no controller (keyboard and mouse work); fixed; title at 60 fps, a new save on Hard, then the first cave, walking and turning at 54-60 fps, 3.8 GB of memory; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it reads no controller (keyboard and mouse work); fixed; title at 60 fps, a new save on Hard, then the first cave, walking and turning at 54-60 fps, 3.8 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9417,7 +9417,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity IL2CPP; its Data Collection prompt was declined; title at 55-60 fps, a hero, Niflheim, about a minute of loading, then the first fight and its skill choices at about 50 fps; 9.8 GB of memory, too much for phones; the controller works throughout; tested with fixes made after 2.1.1 (14); iPhone not checked",
+      "notes": "Tested with the demo: Unity IL2CPP; its Data Collection prompt was declined; title at 55-60 fps, a hero, Niflheim, about a minute of loading, then the first fight and its skill choices at about 50 fps; 9.8 GB of memory, too much for phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9431,7 +9431,7 @@
       "steamAppID": 3047240,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity IL2CPP; its Data Collection prompt was declined; title at 55-60 fps, a hero, Niflheim, about a minute of loading, then the first fight and its skill choices at about 50 fps; 9.8 GB of memory, too much for phones; the controller works throughout; tested with fixes made after 2.1.1 (14); iPhone not checked",
+      "notes": "Unity IL2CPP; its Data Collection prompt was declined; title at 55-60 fps, a hero, Niflheim, about a minute of loading, then the first fight and its skill choices at about 50 fps; 9.8 GB of memory, too much for phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9445,7 +9445,7 @@
       "year": 2023,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Tested with the demo: Unity; stops on its first page, the controller profile (Modern or Classic): with fixes made after 2.1.1 (14) the controller moves between them at 60 fps, but nothing confirms the choice (A, X, Start, Enter, Space, a click); not fixed; iPhone not checked",
+      "notes": "Tested with the demo: Unity; stops on its first page, the controller profile (Modern or Classic): the controller moves between them at 60 fps, but nothing confirms the choice (A, X, Start, Enter, Space, a click); not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9459,7 +9459,7 @@
       "steamAppID": 2614400,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Unity; stops on its first page, the controller profile (Modern or Classic): with fixes made after 2.1.1 (14) the controller moves between them at 60 fps, but nothing confirms the choice (A, X, Start, Enter, Space, a click); not fixed; iPhone not checked",
+      "notes": "Unity; stops on its first page, the controller profile (Modern or Classic): the controller moves between them at 60 fps, but nothing confirms the choice (A, X, Start, Enter, Space, a click); not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9501,7 +9501,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: RPG Maker MZ, played as its page; on RTMHub 2.1.1 (14) and older it stays black (its own plugin switcher reloads the page forever); fixed; title, difficulty, a character and the story opening; iPhone not checked",
+      "notes": "Tested with the demo: RPG Maker MZ, played as its page; on RTMHub 2.1 and older it stays black (its own plugin switcher reloads the page forever); fixed; title, difficulty, a character and the story opening; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9515,7 +9515,7 @@
       "steamAppID": 3195680,
       "arch": "x64",
       "status": "playable",
-      "notes": "RPG Maker MZ, played as its page; on RTMHub 2.1.1 (14) and older it stays black (its own plugin switcher reloads the page forever); fixed; title, difficulty, a character and the story opening; iPhone not checked",
+      "notes": "RPG Maker MZ, played as its page; on RTMHub 2.1 and older it stays black (its own plugin switcher reloads the page forever); fixed; title, difficulty, a character and the story opening; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9529,7 +9529,7 @@
       "year": 2023,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: RPG Maker MZ, played as its page; on RTMHub 2.1.1 (14) and older it stops while loading; fixed (its file-name helper and its WebM splash film); language, title and the opening room, walking; iPhone not checked",
+      "notes": "Tested with the demo: RPG Maker MZ, played as its page; on RTMHub 2.1 and older it stops while loading; fixed (its file-name helper and its WebM splash film); language, title and the opening room, walking; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9543,7 +9543,7 @@
       "steamAppID": 2299800,
       "arch": "x64",
       "status": "playable",
-      "notes": "RPG Maker MZ, played as its page; on RTMHub 2.1.1 (14) and older it stops while loading; fixed (its file-name helper and its WebM splash film); language, title and the opening room, walking; iPhone not checked",
+      "notes": "RPG Maker MZ, played as its page; on RTMHub 2.1 and older it stops while loading; fixed (its file-name helper and its WebM splash film); language, title and the opening room, walking; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9585,7 +9585,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it can close about 54 s into loading (3 of 5 launches); fixed: 0 of 4 with strict x86 memory ordering, now set for it; about four minutes of loading, then the title at 32 fps and the first questions on the game's own on-screen keyboard at 30 fps; 8.3 GB of memory, too much for phones; the controller works; the game itself recommends a keyboard; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it can close about 54 s into loading (3 of 5 launches); fixed: 0 of 4 with strict x86 memory ordering, now set for it; about four minutes of loading, then the title at 32 fps and the first questions on the game's own on-screen keyboard at 30 fps; 8.3 GB of memory, too much for phones; the controller works; the game itself recommends a keyboard; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9599,7 +9599,7 @@
       "steamAppID": 2389670,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it can close about 54 s into loading (3 of 5 launches); fixed: 0 of 4 with strict x86 memory ordering, now set for it; about four minutes of loading, then the title at 32 fps and the first questions on the game's own on-screen keyboard at 30 fps; 8.3 GB of memory, too much for phones; the controller works; the game itself recommends a keyboard; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it can close about 54 s into loading (3 of 5 launches); fixed: 0 of 4 with strict x86 memory ordering, now set for it; about four minutes of loading, then the title at 32 fps and the first questions on the game's own on-screen keyboard at 30 fps; 8.3 GB of memory, too much for phones; the controller works; the game itself recommends a keyboard; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9641,7 +9641,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unreal Engine 5 (Direct3D 12); on RTMHub 2.1.1 (14) and older it stays black: a Windows film library (mfplay) was missing; fixed; the first start asks to restart through Steam once (close it and start it again); title at 34 fps, then Southhill Town at 27-31 fps; 7.9 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
+      "notes": "Tested with the demo: Unreal Engine 5 (Direct3D 12); on RTMHub 2.1 and older it stays black: a Windows film library (mfplay) was missing; fixed; the first start asks to restart through Steam once (close it and start it again); title at 34 fps, then Southhill Town at 27-31 fps; 7.9 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9655,7 +9655,7 @@
       "steamAppID": 3647930,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unreal Engine 5 (Direct3D 12); on RTMHub 2.1.1 (14) and older it stays black: a Windows film library (mfplay) was missing; fixed; the first start asks to restart through Steam once (close it and start it again); title at 34 fps, then Southhill Town at 27-31 fps; 7.9 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
+      "notes": "Unreal Engine 5 (Direct3D 12); on RTMHub 2.1 and older it stays black: a Windows film library (mfplay) was missing; fixed; the first start asks to restart through Steam once (close it and start it again); title at 34 fps, then Southhill Town at 27-31 fps; 7.9 GB of memory, too much for most phones; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9697,7 +9697,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Tested with the demo: Unity; title at 21-24 fps, the prologue and the first 3D practice space at about 14 fps, 6.4-7.1 GB of memory: too slow and too big for a phone; on RTMHub 2.1.1 (14) and older the controller is not read; fixed, it now works throughout; iPhone not checked",
+      "notes": "Tested with the demo: Unity; title at 21-24 fps, the prologue and the first 3D practice space at about 14 fps, 6.4-7.1 GB of memory: too slow and too big for a phone; on RTMHub 2.1 and older the controller is not read; fixed, it now works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9711,7 +9711,7 @@
       "steamAppID": 3484140,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Unity; title at 21-24 fps, the prologue and the first 3D practice space at about 14 fps, 6.4-7.1 GB of memory: too slow and too big for a phone; on RTMHub 2.1.1 (14) and older the controller is not read; fixed, it now works throughout; iPhone not checked",
+      "notes": "Unity; title at 21-24 fps, the prologue and the first 3D practice space at about 14 fps, 6.4-7.1 GB of memory: too slow and too big for a phone; on RTMHub 2.1 and older the controller is not read; fixed, it now works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9725,7 +9725,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; starts in Chinese, English is in Settings; the illustrated intro, then the first house in 3D at 45-55 fps, 2.6 GB of memory; on RTMHub 2.1.1 (14) and older the controller is not read (keyboard and mouse work); fixed; iPhone not checked",
+      "notes": "Tested with the demo: Unity; starts in Chinese, English is in Settings; the illustrated intro, then the first house in 3D at 45-55 fps, 2.6 GB of memory; on RTMHub 2.1 and older the controller is not read (keyboard and mouse work); fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9739,7 +9739,7 @@
       "steamAppID": 4480000,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; starts in Chinese, English is in Settings; the illustrated intro, then the first house in 3D at 45-55 fps, 2.6 GB of memory; on RTMHub 2.1.1 (14) and older the controller is not read (keyboard and mouse work); fixed; iPhone not checked",
+      "notes": "Unity; starts in Chinese, English is in Settings; the illustrated intro, then the first house in 3D at 45-55 fps, 2.6 GB of memory; on RTMHub 2.1 and older the controller is not read (keyboard and mouse work); fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9781,7 +9781,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Tested with the demo: Unity, in Chinese; on RTMHub 2.1.1 (14) and older New Game stays black because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; the film plays, then the first 3D scene at 44-50 fps, 3.1 GB of memory; after a key press the 3D scene turns plain red until the mouse moves (dialogue stays); the name page was not passed; not fixed; Steam lists no controller support; iPhone not checked",
+      "notes": "Tested with the demo: Unity, in Chinese; on RTMHub 2.1 and older New Game stays black because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; the film plays, then the first 3D scene at 44-50 fps, 3.1 GB of memory; after a key press the 3D scene turns plain red until the mouse moves (dialogue stays); the name page was not passed; not fixed; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9795,7 +9795,7 @@
       "steamAppID": 2932530,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Unity, in Chinese; on RTMHub 2.1.1 (14) and older New Game stays black because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; the film plays, then the first 3D scene at 44-50 fps, 3.1 GB of memory; after a key press the 3D scene turns plain red until the mouse moves (dialogue stays); the name page was not passed; not fixed; Steam lists no controller support; iPhone not checked",
+      "notes": "Unity, in Chinese; on RTMHub 2.1 and older New Game stays black because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; the film plays, then the first 3D scene at 44-50 fps, 3.1 GB of memory; after a key press the 3D scene turns plain red until the mouse moves (dialogue stays); the name page was not passed; not fixed; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9865,7 +9865,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity 6; on RTMHub 2.1.1 (14) and older it stays black: Windows' display list was empty, so the game set its size to 0x0; fixed, with its film settings; title in English at 60 fps, the opening film, then the first battlefield at 47-50 fps, 3.3-4.5 GB of memory; the controller works throughout; the game sends usage data without asking; iPhone not checked",
+      "notes": "Tested with the demo: Unity 6; on RTMHub 2.1 and older it stays black: Windows' display list was empty, so the game set its size to 0x0; fixed, with its film settings; title in English at 60 fps, the opening film, then the first battlefield at 47-50 fps, 3.3-4.5 GB of memory; the controller works throughout; the game sends usage data without asking; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9879,7 +9879,7 @@
       "steamAppID": 4778780,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity 6; on RTMHub 2.1.1 (14) and older it stays black: Windows' display list was empty, so the game set its size to 0x0; fixed, with its film settings; title in English at 60 fps, the opening film, then the first battlefield at 47-50 fps, 3.3-4.5 GB of memory; the controller works throughout; the game sends usage data without asking; iPhone not checked",
+      "notes": "Unity 6; on RTMHub 2.1 and older it stays black: Windows' display list was empty, so the game set its size to 0x0; fixed, with its film settings; title in English at 60 fps, the opening film, then the first battlefield at 47-50 fps, 3.3-4.5 GB of memory; the controller works throughout; the game sends usage data without asking; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9893,7 +9893,7 @@
       "year": 2025,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Tested with the demo: Godot 4 (Direct3D 12); on RTMHub 2.1.1 (14) and older it closes 2 s after start; fixed; title, a small new world and character creation at 60 fps, but the open world itself runs at under 1 fps; iPhone not checked",
+      "notes": "Tested with the demo: Godot 4 (Direct3D 12); on RTMHub 2.1 and older it closes 2 s after start; fixed; title, a small new world and character creation at 60 fps, but the open world itself runs at under 1 fps; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9907,7 +9907,7 @@
       "steamAppID": 3646580,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Godot 4 (Direct3D 12); on RTMHub 2.1.1 (14) and older it closes 2 s after start; fixed; title, a small new world and character creation at 60 fps, but the open world itself runs at under 1 fps; iPhone not checked",
+      "notes": "Godot 4 (Direct3D 12); on RTMHub 2.1 and older it closes 2 s after start; fixed; title, a small new world and character creation at 60 fps, but the open world itself runs at under 1 fps; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9921,7 +9921,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it stays white because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; title at 43-60 fps, the opening with English dialogue, then the Disciple's Room at 38-48 fps, 3.3 GB of memory; mouse and keyboard; Steam lists no controller support; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it stays white because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; title at 43-60 fps, the opening with English dialogue, then the Disciple's Room at 38-48 fps, 3.3 GB of memory; mouse and keyboard; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -9935,7 +9935,7 @@
       "steamAppID": 2332640,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it stays white because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; title at 43-60 fps, the opening with English dialogue, then the Disciple's Room at 38-48 fps, 3.3 GB of memory; mouse and keyboard; Steam lists no controller support; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it stays white because its opening film is refused; fixed: RTMHub now turns on its Unity film settings for this game; title at 43-60 fps, the opening with English dialogue, then the Disciple's Room at 38-48 fps, 3.3 GB of memory; mouse and keyboard; Steam lists no controller support; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10145,7 +10145,7 @@
       "year": 2022,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity IL2CPP; starts in Chinese; on RTMHub 2.1.1 (14) and older its Settings page is dead, so the language can't be changed; fixed; title at 60 fps, then Ann's room at 35-41 fps, 3.5 GB of memory; the controller works throughout; iPhone not checked",
+      "notes": "Tested with the demo: Unity IL2CPP; starts in Chinese; on RTMHub 2.1 and older its Settings page is dead, so the language can't be changed; fixed; title at 60 fps, then Ann's room at 35-41 fps, 3.5 GB of memory; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10159,7 +10159,7 @@
       "steamAppID": 1483420,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity IL2CPP; starts in Chinese; on RTMHub 2.1.1 (14) and older its Settings page is dead, so the language can't be changed; fixed; title at 60 fps, then Ann's room at 35-41 fps, 3.5 GB of memory; the controller works throughout; iPhone not checked",
+      "notes": "Unity IL2CPP; starts in Chinese; on RTMHub 2.1 and older its Settings page is dead, so the language can't be changed; fixed; title at 60 fps, then Ann's room at 35-41 fps, 3.5 GB of memory; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10173,7 +10173,7 @@
       "year": 2020,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: RPG Maker MV, played as its page; on RTMHub 2.1.1 (14) and older 'Select language' comes back forever and saves can't be loaded; both fixed; the story in English and the Guild hall; Continue loads the save; driven by the test's own key script; the controller was not tried; iPhone not checked",
+      "notes": "Tested with the demo: RPG Maker MV, played as its page; on RTMHub 2.1 and older 'Select language' comes back forever and saves can't be loaded; both fixed; the story in English and the Guild hall; Continue loads the save; driven by the test's own key script; the controller was not tried; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10187,7 +10187,7 @@
       "steamAppID": 1257960,
       "arch": "x64",
       "status": "playable",
-      "notes": "RPG Maker MV, played as its page; on RTMHub 2.1.1 (14) and older 'Select language' comes back forever and saves can't be loaded; both fixed; the story in English and the Guild hall; Continue loads the save; driven by the test's own key script; the controller was not tried; iPhone not checked",
+      "notes": "RPG Maker MV, played as its page; on RTMHub 2.1 and older 'Select language' comes back forever and saves can't be loaded; both fixed; the story in English and the Guild hall; Continue loads the save; driven by the test's own key script; the controller was not tried; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10229,7 +10229,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: OpenGL ES through Direct3D 11; on RTMHub 2.1.1 (14) and older it closes 9 s after every launch, a fault in RTMHub's own x64 emulator, fixed for every game; Options (English), title and the first shop at 60 fps, 1.3 GB of memory; keyboard and mouse work; the controller does nothing, though Steam lists full support; not fixed; iPhone not checked",
+      "notes": "Tested with the demo: OpenGL ES through Direct3D 11; on RTMHub 2.1 and older it closes 9 s after every launch, a fault in RTMHub's own x64 emulator, fixed for every game; Options (English), title and the first shop at 60 fps, 1.3 GB of memory; keyboard and mouse work; the controller does nothing, though Steam lists full support; not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10243,7 +10243,7 @@
       "steamAppID": 1722990,
       "arch": "x64",
       "status": "playable",
-      "notes": "OpenGL ES through Direct3D 11; on RTMHub 2.1.1 (14) and older it closes 9 s after every launch, a fault in RTMHub's own x64 emulator, fixed for every game; Options (English), title and the first shop at 60 fps, 1.3 GB of memory; keyboard and mouse work; the controller does nothing, though Steam lists full support; not fixed; iPhone not checked",
+      "notes": "OpenGL ES through Direct3D 11; on RTMHub 2.1 and older it closes 9 s after every launch, a fault in RTMHub's own x64 emulator, fixed for every game; Options (English), title and the first shop at 60 fps, 1.3 GB of memory; keyboard and mouse work; the controller does nothing, though Steam lists full support; not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10285,7 +10285,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older the title takes no controller; fixed; the save slot wants A held; the intro, then Will walks the town at about 40 fps, 5.6 GB of memory; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older the title takes no controller; fixed; the save slot wants A held; the intro, then Will walks the town at about 40 fps, 5.6 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10299,7 +10299,7 @@
       "steamAppID": 3670000,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older the title takes no controller; fixed; the save slot wants A held; the intro, then Will walks the town at about 40 fps, 5.6 GB of memory; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older the title takes no controller; fixed; the save slot wants A held; the intro, then Will walks the town at about 40 fps, 5.6 GB of memory; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10425,7 +10425,7 @@
       "year": 2023,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Tested with the demo: Direct3D 12; on RTMHub 2.1.1 (14) and older it reads neither controller nor keyboard on its first notice, and New Game stays black; both fixed (RTMHub now offers the video processor its film player needs); about 22,000 shaders compile in a minute, the 3D title at 17-19 fps, the prologue film at 30 fps, character creation, then the burning village at 18-19 fps, walking and striking with the controller; 10 GB of memory, too much for phones; iPhone not checked",
+      "notes": "Tested with the demo: Direct3D 12; on RTMHub 2.1 and older it reads neither controller nor keyboard on its first notice, and New Game stays black; both fixed (RTMHub now offers the video processor its film player needs); about 22,000 shaders compile in a minute, the 3D title at 17-19 fps, the prologue film at 30 fps, character creation, then the burning village at 18-19 fps, walking and striking with the controller; 10 GB of memory, too much for phones; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10439,7 +10439,7 @@
       "steamAppID": 2285240,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Direct3D 12; on RTMHub 2.1.1 (14) and older it reads neither controller nor keyboard on its first notice, and New Game stays black; both fixed (RTMHub now offers the video processor its film player needs); about 22,000 shaders compile in a minute, the 3D title at 17-19 fps, the prologue film at 30 fps, character creation, then the burning village at 18-19 fps, walking and striking with the controller; 10 GB of memory, too much for phones; iPhone not checked",
+      "notes": "Direct3D 12; on RTMHub 2.1 and older it reads neither controller nor keyboard on its first notice, and New Game stays black; both fixed (RTMHub now offers the video processor its film player needs); about 22,000 shaders compile in a minute, the 3D title at 17-19 fps, the prologue film at 30 fps, character creation, then the burning village at 18-19 fps, walking and striking with the controller; 10 GB of memory, too much for phones; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10481,7 +10481,7 @@
       "year": 2023,
       "arch": "x64",
       "status": "playable",
-      "notes": "Tested with the demo: Unity; on RTMHub 2.1.1 (14) and older it picks an ultra-wide screen that cuts off its pages; fixed; title, the drawn prologue in English and the first mech training field at 60 fps, 5.2 GB of memory; the controller works throughout; iPhone not checked",
+      "notes": "Tested with the demo: Unity; on RTMHub 2.1 and older it picks an ultra-wide screen that cuts off its pages; fixed; title, the drawn prologue in English and the first mech training field at 60 fps, 5.2 GB of memory; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10495,7 +10495,7 @@
       "steamAppID": 2084840,
       "arch": "x64",
       "status": "playable",
-      "notes": "Unity; on RTMHub 2.1.1 (14) and older it picks an ultra-wide screen that cuts off its pages; fixed; title, the drawn prologue in English and the first mech training field at 60 fps, 5.2 GB of memory; the controller works throughout; iPhone not checked",
+      "notes": "Unity; on RTMHub 2.1 and older it picks an ultra-wide screen that cuts off its pages; fixed; title, the drawn prologue in English and the first mech training field at 60 fps, 5.2 GB of memory; the controller works throughout; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10509,7 +10509,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "intro",
-      "notes": "Tested with the demo: Direct3D 12; on RTMHub 2.1.1 (14) and older it reads no controller, has no sound, New Game stays black, and hair and clothes stretch across the screen; all fixed (RTMHub now offers the video processor its film player needs); the opening film and the scenes with Mio and Mayu at 14-29 fps, 7-8 GB of memory, but once she can be walked the world is drawn black, with only the hints visible; not fixed; iPhone not checked",
+      "notes": "Tested with the demo: Direct3D 12; on RTMHub 2.1 and older it reads no controller, has no sound, New Game stays black, and hair and clothes stretch across the screen; all fixed (RTMHub now offers the video processor its film player needs); the opening film and the scenes with Mio and Mayu at 14-29 fps, 7-8 GB of memory, but once she can be walked the world is drawn black, with only the hints visible; not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10523,7 +10523,7 @@
       "steamAppID": 4226020,
       "arch": "x64",
       "status": "intro",
-      "notes": "Direct3D 12; on RTMHub 2.1.1 (14) and older it reads no controller, has no sound, New Game stays black, and hair and clothes stretch across the screen; all fixed (RTMHub now offers the video processor its film player needs); the opening film and the scenes with Mio and Mayu at 14-29 fps, 7-8 GB of memory, but once she can be walked the world is drawn black, with only the hints visible; not fixed; iPhone not checked",
+      "notes": "Direct3D 12; on RTMHub 2.1 and older it reads no controller, has no sound, New Game stays black, and hair and clothes stretch across the screen; all fixed (RTMHub now offers the video processor its film player needs); the opening film and the scenes with Mio and Mayu at 14-29 fps, 7-8 GB of memory, but once she can be walked the world is drawn black, with only the hints visible; not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10537,7 +10537,7 @@
       "year": 2024,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Tested with the demo: Direct3D 12; a few minutes of shader work at first start; menus at 60 fps, the opening with Phoenix at 8-24 fps, then Clive walks and runs with the controller at 15-17 fps, 9-11.4 GB of memory, too much for phones; on RTMHub 2.1.1 (14) and older most of the world is black or missing; fixed; iPhone not checked",
+      "notes": "Tested with the demo: Direct3D 12; a few minutes of shader work at first start; menus at 60 fps, the opening with Phoenix at 8-24 fps, then Clive walks and runs with the controller at 15-17 fps, 9-11.4 GB of memory, too much for phones; on RTMHub 2.1 and older most of the world is black or missing; fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10551,7 +10551,7 @@
       "steamAppID": 2738000,
       "arch": "x64",
       "status": "runnable",
-      "notes": "Direct3D 12; a few minutes of shader work at first start; menus at 60 fps, the opening with Phoenix at 8-24 fps, then Clive walks and runs with the controller at 15-17 fps, 9-11.4 GB of memory, too much for phones; on RTMHub 2.1.1 (14) and older most of the world is black or missing; fixed; iPhone not checked",
+      "notes": "Direct3D 12; a few minutes of shader work at first start; menus at 60 fps, the opening with Phoenix at 8-24 fps, then Clive walks and runs with the controller at 15-17 fps, 9-11.4 GB of memory, too much for phones; on RTMHub 2.1 and older most of the world is black or missing; fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10593,7 +10593,7 @@
       "year": 2026,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Tested with the demo: Unreal Engine 5, started through Steam's client; on RTMHub 2.1.1 (14) and older it asks for the arm64 Visual C++ runtime and closes, and has no sound; both fixed; it can still stop while starting (start it again); title and menus at 53-60 fps, 6.3 GB of memory; the controller works; the first battle loads to its briefing page, where the game stops with 'Pure virtual function being called' (every time); not fixed; iPhone not checked",
+      "notes": "Tested with the demo: Unreal Engine 5, started through Steam's client; on RTMHub 2.1 and older it asks for the arm64 Visual C++ runtime and closes, and has no sound; both fixed; it can still stop while starting (start it again); title and menus at 53-60 fps, 6.3 GB of memory; the controller works; the first battle loads to its briefing page, where the game stops with 'Pure virtual function being called' (every time); not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
@@ -10607,7 +10607,7 @@
       "steamAppID": 4995490,
       "arch": "x64",
       "status": "in-menu",
-      "notes": "Unreal Engine 5, started through Steam's client; on RTMHub 2.1.1 (14) and older it asks for the arm64 Visual C++ runtime and closes, and has no sound; both fixed; it can still stop while starting (start it again); title and menus at 53-60 fps, 6.3 GB of memory; the controller works; the first battle loads to its briefing page, where the game stops with 'Pure virtual function being called' (every time); not fixed; iPhone not checked",
+      "notes": "Unreal Engine 5, started through Steam's client; on RTMHub 2.1 and older it asks for the arm64 Visual C++ runtime and closes, and has no sound; both fixed; it can still stop while starting (start it again); title and menus at 53-60 fps, 6.3 GB of memory; the controller works; the first battle loads to its briefing page, where the game stops with 'Pure virtual function being called' (every time); not fixed; iPhone not checked",
       "downloadSource": "Steam",
       "testOnDevice": "Mac (M6)"
     },
